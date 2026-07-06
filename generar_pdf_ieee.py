@@ -36,6 +36,7 @@ TITLE = ("Evaluación Comparativa de Técnicas de Alto Rendimiento "
 
 AUTHOR = "Carlos Ojeda"
 AFFIL = "Magíster en Informática — Computación de Alto Rendimiento (HPC)"
+REPO = "https://github.com/carlos-ojeda01/tarea_02_hpc"
 
 ABSTRACT = (
     "Este trabajo evalúa cinco enfoques de computación de alto rendimiento "
@@ -81,7 +82,12 @@ def build_styles():
     styles["Affil"] = ParagraphStyle(
         "Affil", parent=ss["Normal"],
         fontName="Times-Italic", fontSize=9, leading=11,
-        alignment=TA_CENTER, spaceAfter=10,
+        alignment=TA_CENTER, spaceAfter=2,
+    )
+    styles["Repo"] = ParagraphStyle(
+        "Repo", parent=ss["Normal"],
+        fontName="Times-Roman", fontSize=8, leading=10,
+        alignment=TA_CENTER, spaceAfter=8,
     )
     styles["Abstract"] = ParagraphStyle(
         "Abstract", parent=ss["Normal"],
@@ -267,6 +273,7 @@ def build():
     story.append(Paragraph(TITLE, styles["Title"]))
     story.append(Paragraph(AUTHOR, styles["Author"]))
     story.append(Paragraph(AFFIL, styles["Affil"]))
+    story.append(Paragraph(REPO, styles["Repo"]))
     story.append(HRFlowable(width="100%", thickness=0.5, color=colors.black,
                             spaceBefore=2, spaceAfter=6))
 
@@ -515,7 +522,7 @@ def build():
         "mapearía a operaciones tensoriales masivas y el speedup podria "
         "ser órdenes de magnitud mayor, como reportan Alsubeihi et al. "
         "[8] con 300x en ecuaciones de transporte. Queda como trabajo "
-        "future re-evaluar JAX con backend GPU.",
+        "futuro re-evaluar JAX con backend GPU.",
     ]:
         story.append(Paragraph(p, styles["Body"]))
 
@@ -703,10 +710,16 @@ def build():
 
         "Como trabajo futuro: re-evaluar JAX con GPU NVIDIA; usar Ray en "
         "clúster multi-nodo real; medir energía con RAPL en servidor "
-        "Intel Linux; explorar variantes SIMD de BMH [12] via intrinsecas "
+        "Intel Linux; explorar variantes SIMD de BMH [12] vía intrínsecas "
         "en Cython.",
     ]:
         story.append(Paragraph(p, styles["Body"]))
+
+    # Nota final: repositorio
+    story.append(Spacer(1, 6))
+    story.append(Paragraph(
+        "Código fuente, Dockerfile, gráficos y datos crudos disponibles en: "
+        + REPO, styles["BodyNoIndent"]))
 
     # Referencias
     story.extend(refs(styles))

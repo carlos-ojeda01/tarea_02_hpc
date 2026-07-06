@@ -98,7 +98,7 @@ ninguna dependencia — Docker se encarga de todo.
 
 ```powershell
 # 1. Clonar o descargar este repositorio
-git clone https://github.com/USUARIO/tarea_02_hpc.git
+git clone https://github.com/carlos-ojeda01/tarea_02_hpc.git
 cd tarea_02_hpc
 
 # 2. Construir la imagen Docker (5-15 min la primera vez)

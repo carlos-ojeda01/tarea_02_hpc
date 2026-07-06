@@ -15,6 +15,8 @@ date: "Julio 2026"
 Magíster en Informática — Computación de Alto Rendimiento (HPC)
 Julio 2026
 
+**Repositorio:** https://github.com/carlos-ojeda01/tarea_02_hpc
+
 ---
 
 ## Resumen
@@ -279,4 +281,4 @@ Como trabajo futuro se plantea: (a) re-evaluar JAX con GPU NVIDIA; (b) usar Ray 
 
 ---
 
-*Apéndice: código fuente, Dockerfile, gráficos y datos crudos disponibles en el repositorio del curso, carpeta `tarea_02/`.*
+*Apéndice: código fuente, Dockerfile, gráficos y datos crudos disponibles en el repositorio público: https://github.com/carlos-ojeda01/tarea_02_hpc (carpeta `tarea_02_hpc/`).*
