@@ -1,0 +1,28 @@
+# docker-compose.yml - HPC Tarea 2
+#
+# Ejecuta el benchmark completo dentro del contenedor y persiste los
+# resultados (graficos, JSON, CSV de codecarbon) en ./resultados del
+# host mediante un bind mount.
+
+services:
+  hpc-tarea2:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: hpc-tarea2-bmh:latest
+    container_name: hpc-tarea2
+    volumes:
+      # Resultados: lo que el contenedor escriba en /app/resultados
+      # aparece en ./resultados del host.
+      - ./resultados:/app/resultados
+    # Limitamos a 4 CPUs para replicar la configuracion OpenMP/Ray del
+    # paper (num_threads=4, num_chunks=4).  Quitalo si quieres usar
+    # todos los nucleos.
+    cpus: "4.0"
+    # Memoria abundante para cargar 100M de Pi (~100 MB) + ventanas
+    mem_limit: 4g
+    # Opcional: descomenta para mantener el contenedor vivo y poder
+    # hacer docker exec y explorar escenarios tar/image/save/load.
+    # tty: true
+    # stdin_open: true
+    # command: ["sleep", "infinity"]

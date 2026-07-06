@@ -1,0 +1,28 @@
+# --- build context ---
+build/
+__pycache__/
+*.pyc
+*.pyd
+*.so
+*.c
+resultados/
+pi_100m.txt
+pi_10m.txt
+pi_10m_test.txt
+*.png
+*.log
+.venv/
+.git/
+.DS_Store
+emissions_*.csv
+consola_log.txt
+# Dockerfiles no se copian a si mismos
+Dockerfile
+Dockerfile.*
+.dockerignore
+docker-compose*.yml
+README*.md
+informe*.md
+articulo*.md
+referencias*.bib
+trabajo*.md

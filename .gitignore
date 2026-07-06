@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Cython build artifacts (se recompilan con setup.py o en Docker)
+build/
+*.c
+search_bmh.c
+
+# Dataset de 100M decimales de Pi (se descarga en build time en Docker,
+# o con generate_pi.py localmente). No se commitea por peso (100 MB).
+pi_100m.txt
+pi_10m.txt
+pi_10m_test.txt
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Docker tarballs generados por escenarios_docker.ps1
+*.tar
+
+# Logs y archivos temporales
+*.log
+_test_*.py
+_fix_*.py
+_check_*.py
+_regen_*.py
+_explicar*.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

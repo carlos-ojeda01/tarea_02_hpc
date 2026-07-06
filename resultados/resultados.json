@@ -1,0 +1,77 @@
+{
+  "entorno": {
+    "plataforma": "Windows 11",
+    "python": "3.14.3",
+    "cpu": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "hostname": "Carlos",
+    "cores": 12,
+    "jax_backend": "cpu",
+    "ray_backend": "multiprocessing+SHM",
+    "num_threads_openmp": 4,
+    "num_chunks_ray": 4
+  },
+  "escenario_A_encontrado": {
+    "Python Puro": {
+      "time": 0.613887200015597,
+      "energy": 1.0249480323060185e-05,
+      "idx": 50000000
+    },
+    "NumPy": {
+      "time": 1.2160290000028908,
+      "energy": 2.7150809724165826e-05,
+      "idx": 50000000
+    },
+    "Cython Secuencial": {
+      "time": 0.01827259996207431,
+      "energy": 6.51737244300201e-06,
+      "idx": 50000000
+    },
+    "Cython + OpenMP": {
+      "time": 0.012584500014781952,
+      "energy": 6.742012258173596e-06,
+      "idx": 50000000
+    },
+    "JAX (CPU)": {
+      "time": 0.2900048000155948,
+      "energy": 8.309379105314247e-06,
+      "idx": 50000000
+    },
+    "Ray (multiprocessing+SHM)": {
+      "time": 0.09939770004712045,
+      "energy": 7.3202430212314305e-06,
+      "idx": 50000000
+    }
+  },
+  "escenario_B_no_encontrado": {
+    "Python Puro": {
+      "time": 1.0434760000207461,
+      "energy": 2.438867417488073e-05,
+      "idx": -1
+    },
+    "NumPy": {
+      "time": 2.7553559000371024,
+      "energy": 1.820595792234405e-05,
+      "idx": -1
+    },
+    "Cython Secuencial": {
+      "time": 0.031354399980045855,
+      "energy": 6.7814019541064095e-06,
+      "idx": -1
+    },
+    "Cython + OpenMP": {
+      "time": 0.00988669996149838,
+      "energy": 6.60788389298204e-06,
+      "idx": -1
+    },
+    "JAX (CPU)": {
+      "time": 0.6476517000119202,
+      "energy": 1.0601692625768045e-05,
+      "idx": -1
+    },
+    "Ray (multiprocessing+SHM)": {
+      "time": 0.08584779995726421,
+      "energy": 6.960678981274819e-06,
+      "idx": -1
+    }
+  }
+}

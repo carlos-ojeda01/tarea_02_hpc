@@ -1,0 +1,19 @@
+# Requisitos del entorno de ejecucion del benchmark HPC Tarea 2.
+# Versiones fijadas para reproducibilidad dentro del contenedor.
+#
+# Nota: se usa Python 3.11 en el contenedor Docker (slim) porque:
+#  - Ray aun no publica wheels estables para CPython 3.14 (que si
+#    usamos en la maquina Windows del autor).
+#  - JAX, Cython y codecarbon tienen wheels ampliamente disponibles
+#    para 3.11 en Linux.
+# El codigo Python es compatible con 3.11 y 3.14 (sin features 3.14
+# especificas).
+
+Cython>=3.0
+numpy>=1.24
+jax[cpu]>=0.4
+ray>=2.9
+codecarbon>=2.5
+matplotlib>=3.7
+setuptools>=68
+wheel>=0.40
